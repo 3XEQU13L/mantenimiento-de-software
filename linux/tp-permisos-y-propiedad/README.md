@@ -217,6 +217,3 @@ El comando `chmod -R 700 proyectos` aplica `rwx------` al directorio `proyectos`
 - [ ] El `README.md` está en `linux/tp-permisos-y-propiedad/`.
 - [ ] Se copió la URL directa del repositorio público de GitHub en Google Classroom.
 
-## Entrega
-
-La resolución debe quedar en el repositorio público `mantenimiento-de-software`, dentro de `linux/tp-permisos-y-propiedad/`. Al finalizar, entregar en Google Classroom la URL directa del repositorio de GitHub.
