@@ -169,20 +169,3 @@ La opción `-r` solicita eliminar también el directorio personal del usuario y 
 
 Para que `groupdel` permita eliminar un grupo, este no debe ser el grupo principal de ningún usuario. Por eso, primero se elimina la cuenta `marta` (que tenía a `docentes` como grupo principal) y luego se elimina el grupo.
 
----
-
-## Lista de verificación para la entrega
-
-- [ ] Ejecutar los comandos en una terminal Linux real y con los privilegios indicados.
-- [ ] Guardar la captura completa de creación de grupo y usuario como `assets/01_creacion_grupo_usuario.png`.
-- [ ] Guardar la captura de pertenencia a grupos como `assets/02_pertenencia_grupos.png`.
-- [ ] Guardar la captura de modificación de usuario como `assets/03_modificacion_usuario.png`.
-- [ ] Guardar la captura de consulta de ficheros como `assets/04_ficheros_configuracion.png`.
-- [ ] Guardar la captura de eliminación de usuario y grupo como `assets/05_eliminacion_usuario_grupo.png`.
-- [ ] Verificar que cada captura muestre la ventana completa de terminal, el prompt con usuario y host, los comandos y sus salidas.
-- [ ] Confirmar que los comandos terminaron correctamente. Si el usuario o grupo ya existen, revisar el estado antes de repetir los comandos.
-- [ ] Entregar en Google Classroom la URL del repositorio público.
-
-## Ubicación en GitHub
-
-Este trabajo está organizado en `linux/tp-usuarios-y-grupos/` dentro del repositorio `mantenimiento-de-software`.
