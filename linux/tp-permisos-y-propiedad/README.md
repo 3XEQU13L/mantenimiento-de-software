@@ -2,9 +2,8 @@
 
 - **Materia:** Mantenimiento de Software
 - **Estudiante:** Exequiel Díaz
-- **Fecha de entrega:** 2026
+- **Fecha de entrega:** 18 de Diciembre de 2026
 
-> **Importante:** reemplazar el nombre del estudiante si corresponde. Las imágenes indicadas abajo deben ser capturas reales de la terminal utilizada para realizar la práctica. No se incluyen capturas simuladas.
 
 ## Objetivo
 
@@ -202,18 +201,4 @@ Si se quita el permiso `x`, los usuarios afectados no podrán atravesar el direc
 
 El comando `chmod -R 700 proyectos` aplica `rwx------` al directorio `proyectos` y también a los archivos y subdirectorios que contiene: el propietario tiene lectura, escritura y ejecución; el grupo y otros no tienen permisos.
 
----
-
-## Lista de verificación antes de entregar
-
-- [ ] Se ejecutaron los comandos en una terminal Linux real.
-- [ ] La captura `01_lectura_permisos_ls.png` muestra `touch` y `ls -l`.
-- [ ] La captura `02_chmod_octal.png` muestra los cambios a `640` y `755`.
-- [ ] La captura `03_chmod_simbolico.png` muestra `go-x` y `a+w`.
-- [ ] La captura `04_cambio_propietario_grupo.png` muestra `chgrp` y `chown` sin errores.
-- [ ] La captura `05_chmod_recursivo.png` muestra `chmod -R 700` y los listados.
-- [ ] Cada captura incluye la ventana completa de la terminal, con el prompt visible (usuario y equipo), los comandos y sus salidas.
-- [ ] Las cinco imágenes están guardadas en `assets/` con los nombres exactos indicados.
-- [ ] El `README.md` está en `linux/tp-permisos-y-propiedad/`.
-- [ ] Se copió la URL directa del repositorio público de GitHub en Google Classroom.
 
