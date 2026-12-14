@@ -1,0 +1,8 @@
+Guardar en esta carpeta las cinco capturas reales de la terminal, con estos nombres exactos:
+01_creacion_grupo_usuario.png
+02_pertenencia_grupos.png
+03_modificacion_usuario.png
+04_ficheros_configuracion.png
+05_eliminacion_usuario_grupo.png
+
+Las capturas deben mostrar la ventana completa, el prompt con usuario y host, los comandos y sus salidas. No reemplazar las evidencias por imágenes simuladas.
