@@ -1,0 +1,7 @@
+Guardar en esta carpeta las cuatro capturas reales de la terminal, con estos nombres exactos:
+01_navegacion_archivos.png
+02_procesos_top.png
+03_info_sistema.png
+04_red_espacio.png
+
+Cada captura debe mostrar la ventana completa, el prompt con usuario y host, los comandos y sus salidas.
