@@ -1,0 +1,8 @@
+Guardar en esta carpeta las cinco capturas reales de la terminal, con estos nombres exactos:
+01_raiz_ls.png
+02_case_sensitivity.png
+03_archivos_ocultos.png
+04_creacion_directorio.png
+05_proc_dev.png
+
+Cada captura debe mostrar el prompt de la terminal (usuario y nombre del equipo), el comando ejecutado y su salida.
