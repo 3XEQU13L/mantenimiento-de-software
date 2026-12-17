@@ -1,4 +1,4 @@
-Guardar en esta carpeta las cuatro capturas reales de la terminal, con estos nombres exactos:
+
 01_navegacion_archivos.png
 02_procesos_top.png
 03_info_sistema.png
