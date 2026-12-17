@@ -2,9 +2,8 @@
 
 - **Materia:** Mantenimiento de Software
 - **Estudiante:** Exequiel Díaz
-- **Fecha de entrega:** 2026
+- **Fecha de entrega:** 18 de diciembre de 2026
 
-> **Evidencias:** Las capturas deben ser reales, tomadas de tu propia terminal Linux. Este README deja preparadas las ubicaciones y explicaciones, pero no inventa ejecuciones ni capturas.
 
 ## Objetivo
 
