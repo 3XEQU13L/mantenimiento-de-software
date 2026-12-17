@@ -2,9 +2,8 @@
 
 - **Materia:** Mantenimiento de Software
 - **Estudiante:** Exequiel Díaz
-- **Fecha de entrega:** 2026
+- **Fecha de entrega:** 18 de diciembre de 2026
 
-> **Evidencias:** Las capturas deben ser reales, tomadas de tu propia terminal. Este documento prepara los espacios y las explicaciones, pero no inventa resultados de comandos ni capturas.
 
 ## Objetivo
 
@@ -133,19 +132,3 @@ El comando `ping` se utiliza para comprobar si un destino de red puede alcanzars
 
 En esta práctica, `-c 4` indica que se deben enviar cuatro solicitudes a la dirección `8.8.8.8`. Una falta de respuesta no demuestra por sí sola que el equipo esté desconectado: la red o el destino pueden filtrar o bloquear mensajes ICMP.
 
----
-
-## Lista de verificación para la entrega
-
-- [ ] Ejecutar los comandos en una terminal Linux real.
-- [ ] Guardar la captura de navegación y archivos como `assets/01_navegacion_archivos.png`.
-- [ ] Guardar la captura de monitoreo de procesos como `assets/02_procesos_top.png`.
-- [ ] Guardar la captura de información del sistema como `assets/03_info_sistema.png`.
-- [ ] Guardar la captura de red y espacio en disco como `assets/04_red_espacio.png`.
-- [ ] Cada captura debe mostrar la ventana completa de terminal, el prompt con usuario y host, los comandos y sus salidas.
-- [ ] Revisar que las imágenes estén en la carpeta `assets/` y tengan exactamente los nombres indicados.
-- [ ] Entregar en Google Classroom la URL del repositorio público de GitHub.
-
-## Ubicación en GitHub
-
-Este trabajo se encuentra organizado en `linux/tp-comandos-basicos/` dentro del repositorio `mantenimiento-de-software`.
