@@ -2,9 +2,8 @@
 
 - **Materia:** Mantenimiento de Software
 - **Estudiante:** Exequiel Díaz
-- **Fecha de entrega:** 2026
+- **Fecha de entrega:** 18 de diciembre de 2026
 
-> **Evidencias:** Las capturas deben ser reales y tomadas de tu propia terminal. Este README prepara las explicaciones y los espacios para las imágenes; no incluye capturas simuladas.
 
 ## Objetivo
 
@@ -118,20 +117,3 @@ El directorio `/proc` es un sistema de archivos virtual que expone información 
 
 Entre otros datos, permite consultar información sobre procesos en ejecución (mediante directorios identificados con sus PID), información del procesador, memoria, dispositivos y parámetros del kernel. Es una interfaz para inspeccionar el estado interno del sistema operativo.
 
----
-
-## Lista de verificación para la entrega
-
-- [ ] Ejecutar los comandos en una terminal Linux real.
-- [ ] Guardar la captura del listado de la raíz como `assets/01_raiz_ls.png`.
-- [ ] Guardar la captura de sensibilidad a mayúsculas y minúsculas como `assets/02_case_sensitivity.png`.
-- [ ] Guardar la captura de archivos ocultos como `assets/03_archivos_ocultos.png`.
-- [ ] Guardar la captura de creación del directorio como `assets/04_creacion_directorio.png`.
-- [ ] Guardar la captura de exploración de `/proc` y `/dev` como `assets/05_proc_dev.png`.
-- [ ] Cada captura debe mostrar el prompt de la terminal (usuario y nombre del equipo), el comando ejecutado y su salida.
-- [ ] Verificar que las imágenes estén dentro de `assets/` y tengan exactamente los nombres indicados.
-- [ ] Entregar en Google Classroom la URL directa del repositorio público.
-
-## Ubicación en GitHub
-
-Este trabajo está organizado en `linux/tp-sistemas-de-archivos/` dentro del repositorio `mantenimiento-de-software`.
