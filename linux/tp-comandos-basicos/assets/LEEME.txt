@@ -4,4 +4,3 @@ Guardar en esta carpeta las cuatro capturas reales de la terminal, con estos nom
 03_info_sistema.png
 04_red_espacio.png
 
-Cada captura debe mostrar la ventana completa, el prompt con usuario y host, los comandos y sus salidas.
